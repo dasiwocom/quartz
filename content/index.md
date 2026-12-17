@@ -1,7 +1,12 @@
 ---
-title: 首页
+title:
+aliases:
+description:
+tags:
+cssclasses:
+  - cardslist
+permalink:
 ---
-
 - [[wiki/index|百科]]
     - 整理各个学科的知识、概念和专业术语。
 - [[notes/index|笔记]]
