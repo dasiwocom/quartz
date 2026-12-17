@@ -4,7 +4,7 @@ tags:
   - component
 ---
 
-Quartz can add a comment section to your pages with the [[Quartz/plugins/Comments|Comments]] plugin, so readers can leave comments on your site.
+Quartz can add a comment section to your pages with the [[quartz/plugins/Comments|Comments]] plugin, so readers can leave comments on your site.
 
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.

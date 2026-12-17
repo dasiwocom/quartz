@@ -8,7 +8,7 @@ There are four ways to change a component, from least to most effort. Try them i
 
 ## 1. Options
 
-Most components have options; each plugin's page under [[Quartz/plugins/index|Plugins]] lists them. Set them in `quartz.config.yaml`:
+Most components have options; each plugin's page under [[quartz/plugins/index|Plugins]] lists them. Set them in `quartz.config.yaml`:
 
 ```yaml title="quartz.config.yaml"
 plugins:

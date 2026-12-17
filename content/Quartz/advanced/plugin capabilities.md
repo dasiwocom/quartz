@@ -4,7 +4,7 @@ title: Plugin capabilities
 
 Quartz plugins cooperate through channels the type system can't see:
 
-- `file.data` keys (e.g. built-in [[CrawlLinks|link processing]] writes `links`, [[Quartz/plugins/Backlinks|backlinks]] reads it),
+- `file.data` keys (e.g. built-in [[CrawlLinks|link processing]] writes `links`, [[quartz/plugins/Backlinks|backlinks]] reads it),
 - DOM classes queried by client scripts (OFM's mermaid script looks for syntax-highlighting's `.clipboard-button`),
 - browser globals and document events (`fetchData`, `addCleanup`, `nav`, `themechange`),
 - emitted files (`static/contentIndex.json`, read by search, explorer and graph),

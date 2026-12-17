@@ -12,7 +12,7 @@ enabled: true
 required: true
 ---
 
-Link processing is [[built-in processing|built into Quartz]] (it used to be the `crawl-links` plugin). It rewrites links and embedded resources (images, videos, SVG embeds, …) so they point to the right place from any page, adds the `internal` / `external` / `alias` / `broken` classes, and records each page's outgoing links in `file.data.links` — used by [[Quartz/features/backlinks|backlinks]], the [[graph view]], the content index and the `has-backlinks` layout condition. See [[Obsidian compatibility]] for more information.
+Link processing is [[built-in processing|built into Quartz]] (it used to be the `crawl-links` plugin). It rewrites links and embedded resources (images, videos, SVG embeds, …) so they point to the right place from any page, adds the `internal` / `external` / `alias` / `broken` classes, and records each page's outgoing links in `file.data.links` — used by [[quartz/features/backlinks|backlinks]], the [[graph view]], the content index and the `has-backlinks` layout condition. See [[Obsidian compatibility]] for more information.
 
 Configure it under `configuration.links` in `quartz.config.yaml`:
 

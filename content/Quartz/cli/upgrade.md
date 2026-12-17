@@ -42,7 +42,7 @@ If an upgrade goes wrong or leaves your project in an unusable state, you can us
 
 ## Flags
 
-The `upgrade` command supports the standard [[Quartz/cli/index|common flags]] (`--directory`, `--verbose`).
+The `upgrade` command supports the standard [[quartz/cli/index|common flags]] (`--directory`, `--verbose`).
 
 ## See Also
 

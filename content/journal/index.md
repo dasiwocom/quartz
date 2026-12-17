@@ -4,5 +4,5 @@ aliases:
 description:
 tags:
 cssclasses:
-premalink: novels
+premalink:
 ---

@@ -14,7 +14,7 @@ Adds a comment section to the bottom of each page, backed by [Giscus](https://gi
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.
 
-See [[Quartz/features/comments|Comments]] for setup instructions.
+See [[quartz/features/comments|Comments]] for setup instructions.
 
 ## Configuration
 
