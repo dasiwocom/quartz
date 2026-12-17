@@ -1,5 +1,5 @@
 ---
-title:
+title: 日记
 aliases:
 description:
 tags:
