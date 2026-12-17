@@ -1,0 +1,75 @@
+/* 卡片列表 */
+article.cardslist > .markdown-preview-view {
+  > ul,
+  > .el-ul > ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 0;
+    margin: 12px 0 22px;
+    list-style: none;
+
+    /* 卡片外观 */
+    > li {
+      position: relative;
+      list-style: none;
+      margin: 0;
+      padding: 16px;
+      border-radius: 8px;
+      background: color-mix(
+        in srgb, var(--dark) 6%, var(--light)
+      );
+      transition: background-color 0.16s;
+
+      /* 鼠标悬停 */
+      &:hover {
+        background: color-mix(
+          in srgb, var(--dark) 12%, var(--light)
+        );
+      }
+
+      /* 卡片标题 */
+      > a.internal {
+        position: static;
+        background: transparent;
+        color: var(--dark);
+        text-decoration: none;
+        font-weight: 600;
+        padding: 0;
+
+        /* 整张卡片可以点击 */
+        &::after {
+          content: "";
+          position: absolute;
+          inset: 0;
+        }
+      }
+
+      /* 卡片描述 */
+      > ul {
+        list-style: none;
+        padding: 0;
+        margin: 6px 0 0;
+
+        > li {
+          list-style: none;
+          margin: 0;
+          padding: 0;
+          color: var(--darkgray);
+          font-size: 0.9em;
+          line-height: 1.55;
+        }
+      }
+    }
+  }
+}
+
+/* 手机端单列 */
+@media (max-width: 600px) {
+  article.cardslist > .markdown-preview-view {
+    > ul,
+    > .el-ul > ul {
+      grid-template-columns: 1fr;
+    }
+  }
+}
