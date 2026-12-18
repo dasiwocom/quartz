@@ -1,3 +1,13 @@
+---
+title:
+aliases:
+description:
+tags:
+  - math
+  - markdown
+cssclasses:
+permalink:
+---
 
 $$
 f(x)=

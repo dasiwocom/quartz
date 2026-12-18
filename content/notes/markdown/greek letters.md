@@ -1,3 +1,12 @@
+---
+title:
+aliases:
+description:
+tags:
+  - markdown
+cssclasses:
+permalink:
+---
 | command       | symbol | name              |
 | ------------- | ------ | ----------------- |
 | `\alpha`      | α      | alpha             |

@@ -1,3 +1,12 @@
+---
+title:
+aliases:
+description:
+tags:
+  - markdown
+cssclasses:
+permalink:
+---
 | Column A | Column B | Column C |
 | :------- | :------: | -------: |
 | left     |  center  |    right |

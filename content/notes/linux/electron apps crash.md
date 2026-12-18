@@ -1,3 +1,15 @@
+---
+title:
+aliases:
+description:
+tags:
+  - linux
+  - electron
+  - sandbox
+  - chromium
+cssclasses:
+permalink:
+---
 在使用Linux系统时，常常会出现应用闪退的情况，例如：QQ音乐，QQ，微信，IDE。
 
 原因是软件使用的是Electron/Chromium内核，而Debian，LinuxMint等系统对Chromium沙箱权限（sandbox）限制严格，Electron程序默认开启沙箱会冲突，直接崩溃退出。
