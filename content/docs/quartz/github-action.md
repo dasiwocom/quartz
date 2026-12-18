@@ -10,7 +10,7 @@ The [Quartz GitHub Action](https://github.com/quartz-community/action) builds a 
 > [!tip] Which setup do I need?
 >
 > - **Just notes** (an Obsidian vault, a `docs/` folder in a project, a notes repository): use the action. Your repository stays small, and new Quartz releases reach your site without `npx quartz upgrade`.
-> - **Changes to Quartz itself** (your own components, layouts or edits to Quartz's code): keep your own copy of Quartz, set up as in [[installation]], and deploy it as in [[hosting]].
+> - **Changes to Quartz itself** (your own components, layouts or edits to Quartz's code): keep your own copy of Quartz, set up as in [[docs/quartz/getting-started/installation]], and deploy it as in [[hosting]].
 >
 > Both build the same site from the same `quartz.config.yaml`. The action needs Quartz 5.4.0 or later.
 

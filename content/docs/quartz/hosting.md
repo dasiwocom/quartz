@@ -10,7 +10,7 @@ However, if you'd like to publish your site to the world, you need a way to host
 > If your repository holds just your notes (an Obsidian vault, a project's `docs/` folder) and not a copy of Quartz, the [[github-action|Quartz GitHub Action]] builds and deploys it to GitHub Pages without cloning Quartz. The rest of this page is for sites that are a copy of Quartz.
 
 > [!warning]
-> The rest of this guide assumes that you've already created your own GitHub repository for Quartz. If you haven't already, follow the [[installation#Setting Up Your GitHub Repository|GitHub repository setup]] section of the installation guide.
+> The rest of this guide assumes that you've already created your own GitHub repository for Quartz. If you haven't already, follow the [[docs/quartz/getting-started/installation#Setting Up Your GitHub Repository|GitHub repository setup]] section of the installation guide.
 
 > [!hint]
 > Some Quartz features (like [[RSS Feed]] and sitemap generation) require `baseUrl` to be configured properly in your [[configuration]] to work properly. Make sure you set this before deploying!

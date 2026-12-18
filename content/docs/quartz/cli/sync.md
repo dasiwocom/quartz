@@ -73,4 +73,4 @@ If you have a very large number of changes, Git might occasionally fail due to b
 
 Quartz pulls with `git pull --no-rebase --autostash --no-edit --allow-unrelated-histories`: remote changes are merged (not rebased) without opening an editor, and uncommitted changes (e.g. with `--no-commit`) are set aside during the pull and brought back afterwards. If a conflict occurs, resolve it with standard Git tools, commit, and run `npx quartz sync --no-pull`.
 
-For more information on initial setup, see [[installation]].
+For more information on initial setup, see [[docs/quartz/getting-started/installation]].
