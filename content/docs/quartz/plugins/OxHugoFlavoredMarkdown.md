@@ -20,7 +20,7 @@ This plugin accepts the following configuration options:
 - `removePredefinedAnchor`: If `true` (default), strips predefined anchors (`{#id}`) from headings.
 - `removeHugoShortcode`: If `true` (default), removes Hugo shortcode syntax (`{{}}`) from the content.
 - `replaceFigureWithMdImg`: If `true` (default), replaces `<figure/>` with `![]()`.
-- `replaceOrgLatex`: If `true` (default), converts Org-mode [[quartz/features/Latex|Latex]] fragments to Quartz-compatible LaTeX wrapped in `$` (for inline) and `$$` (for block equations).
+- `replaceOrgLatex`: If `true` (default), converts Org-mode [[docs/quartz/features/Latex|Latex]] fragments to Quartz-compatible LaTeX wrapped in `$` (for inline) and `$$` (for block equations).
 
 > [!warning]
 > While you can use this together with [[ObsidianFlavoredMarkdown]], it's not recommended because it might mutate the file in unexpected ways. Use with caution.

@@ -6,7 +6,7 @@ Quartz is a fast, batteries-included static-site generator that transforms Markd
 
 ## 🪴 Get Started
 
-Quartz requires **at least [Node](https://nodejs.org/) v22.22** and `npm` v10.9.2 to function correctly. Ensure you have these installed on your machine before continuing. See the [[quartz/getting-started/index#Prerequisites|prerequisites]] for help installing them.
+Quartz requires **at least [Node](https://nodejs.org/) v22.22** and `npm` v10.9.2 to function correctly. Ensure you have these installed on your machine before continuing. See the [[docs/quartz/getting-started/index#Prerequisites|prerequisites]] for help installing them.
 
 > [!tip] GitHub users
 > You can also use the **[GitHub template](https://github.com/jackyzha0/quartz/generate)** to create your repository in one click, then clone that instead. See [[installation#Option A Use the GitHub Template Recommended|Option A]] in the installation guide.
@@ -36,7 +36,7 @@ Your site is now running at `http://localhost:8080`. From here:
 > [!tip] Notes on GitHub
 > If your notes are already in a GitHub repository, the [[github-action|Quartz GitHub Action]] publishes them to GitHub Pages without cloning Quartz.
 
-For the full walkthrough, see the [[quartz/getting-started/index|Getting Started]] guide.
+For the full walkthrough, see the [[docs/quartz/getting-started/index|Getting Started]] guide.
 
 ### Returning User?
 
@@ -55,7 +55,7 @@ npx quartz build --serve
 
 ## 🔧 Features
 
-- [[Obsidian compatibility]], [[full-text search]], [[graph view]], [[wikilinks|wikilinks, transclusions]], [[quartz/plugins/Backlinks]], [[quartz/features/Latex|Latex]], [[syntax highlighting]], [[popover previews]], [[Docker Support]], [[i18n|internationalization]], [[quartz/features/comments|comments]] and [many more](./features/) right out of the box
+- [[Obsidian compatibility]], [[full-text search]], [[graph view]], [[wikilinks|wikilinks, transclusions]], [[docs/quartz/plugins/Backlinks]], [[docs/quartz/features/Latex|Latex]], [[syntax highlighting]], [[popover previews]], [[Docker Support]], [[i18n|internationalization]], [[docs/quartz/features/comments|comments]] and [many more](./features/) right out of the box
 - Hot-reload on configuration edits and incremental rebuilds for content edits
 - Simple JSX layouts and [[creating components|page components]]
 - [[SPA Routing|Ridiculously fast page loads]] and tiny bundle sizes

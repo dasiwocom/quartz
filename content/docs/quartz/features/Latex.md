@@ -4,7 +4,7 @@ tags:
   - feature/transformer
 ---
 
-Quartz uses [Katex](https://katex.org/) by default to typeset both inline and block math expressions at build time. [MathJax](https://www.mathjax.org/) and [Typst](https://typst.app/) are available with the [[quartz/plugins/Latex|Latex]] plugin's `renderEngine` option (`katex`, `mathjax` or `typst`).
+Quartz uses [Katex](https://katex.org/) by default to typeset both inline and block math expressions at build time. [MathJax](https://www.mathjax.org/) and [Typst](https://typst.app/) are available with the [[docs/quartz/plugins/Latex|Latex]] plugin's `renderEngine` option (`katex`, `mathjax` or `typst`).
 
 ## Syntax
 
@@ -73,4 +73,4 @@ import "katex/contrib/mhchem"
 
 ## Customization
 
-Latex parsing is a functionality of the [[quartz/plugins/Latex|Latex]] plugin. See the plugin page for customization options.
+Latex parsing is a functionality of the [[docs/quartz/plugins/Latex|Latex]] plugin. See the plugin page for customization options.

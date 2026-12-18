@@ -9,12 +9,12 @@ Quartz comes with a wide variety of features out of the box. Most features are p
 - [[Obsidian compatibility]] — Full support for Obsidian-flavored Markdown
 - [[wikilinks]] — Link between notes using `[[wikilinks]]` syntax
 - [[callouts]] — Obsidian-style callout blocks
-- [[quartz/features/Latex|Latex]] — LaTeX math rendering
+- [[docs/quartz/features/Latex|Latex]] — LaTeX math rendering
 - [[Mermaid diagrams]] — Mermaid fences (Mermaid.js default, Pele via `diagramRenderer`)
 - [[syntax highlighting|Syntax highlighting]] — Code block highlighting with themes
 - [[OxHugo compatibility]] — Support for ox-hugo Markdown
 - [[Roam Research compatibility]] — Support for Roam Research syntax
-- [[quartz/features/Citations|Citations]] — Academic citation support
+- [[docs/quartz/features/Citations|Citations]] — Academic citation support
 - [[Canvas]] — Render Obsidian Canvas files as interactive pages
 - [[Bases]] — Database-like views for your notes (tables, cards, lists, boards, galleries)
 - [[built-in processing]] — Frontmatter, link resolution, drafts and the content index, built into Quartz
@@ -23,9 +23,9 @@ Quartz comes with a wide variety of features out of the box. Most features are p
 
 - [[full-text search]] — Search across all your notes
 - [[graph view]] — Interactive graph visualization of note connections
-- [[quartz/features/backlinks]] — See which notes link to the current page
-- [[quartz/features/explorer]] — File tree sidebar for browsing notes
-- [[quartz/features/breadcrumbs]] — Breadcrumb navigation trail
+- [[docs/quartz/features/backlinks]] — See which notes link to the current page
+- [[docs/quartz/features/explorer]] — File tree sidebar for browsing notes
+- [[docs/quartz/features/breadcrumbs]] — Breadcrumb navigation trail
 - [[table of contents]] — Per-page table of contents
 - [[folder and tag listings]] — Browse notes by folder or tag
 - [[recent notes]] — Display recently modified notes
@@ -36,9 +36,9 @@ Quartz comes with a wide variety of features out of the box. Most features are p
 
 ## Appearance & Reading
 
-- [[quartz/features/darkmode]] — Light and dark mode toggle
+- [[docs/quartz/features/darkmode]] — Light and dark mode toggle
 - [[reader mode]] — Distraction-free reading experience
-- [[quartz/features/comments|comments]] — Add comments via Giscus
+- [[docs/quartz/features/comments|comments]] — Add comments via Giscus
 - [[social images]] — Auto-generated Open Graph images for social sharing
 
 ## Publishing & Deployment

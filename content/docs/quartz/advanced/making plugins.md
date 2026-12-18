@@ -126,7 +126,7 @@ Transformers run in plugin order (see [[plugin manifest#defaultOrder]]); the bui
 
 Normally for both `remark` and `rehype`, you can find existing plugins that you can use. If you'd like to create your own `remark` or `rehype` plugin, checkout the [guide to creating a plugin](https://unifiedjs.com/learn/guide/create-a-plugin/) using `unified` (the underlying AST parser and transformer library).
 
-A good example of a transformer plugin that borrows from the `remark` and `rehype` ecosystems is the [[quartz/plugins/Latex|Latex]] plugin (simplified):
+A good example of a transformer plugin that borrows from the `remark` and `rehype` ecosystems is the [[docs/quartz/plugins/Latex|Latex]] plugin (simplified):
 
 ```ts
 import remarkMath from "remark-math"

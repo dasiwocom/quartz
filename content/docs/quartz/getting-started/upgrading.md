@@ -48,7 +48,7 @@ npx quartz plugin install --latest
 
 - [[CustomOgImages]]: `imageFormat` (`webp` or `jpeg`).
 - [[Frontmatter#Properties panel plugin (note-properties)|NoteProperties]]: `maxValueHeight`.
-- [[quartz/plugins/Comments]]: `optIn` and `property`.
+- [[docs/quartz/plugins/Comments]]: `optIn` and `property`.
 - [[CanvasPage]] and [[ObsidianPluginExcalidraw]]: the `|static` and `|interactive` embed flags.
 
 See [[whats-new#New in 5.5|What's new in 5.5]].
@@ -164,7 +164,7 @@ npx quartz plugin install --latest
 - `extends` (experimental in 5.3, stable since 5.4) and `before`/`after` on plugin entries. See [[configuration#Extending the default configuration]].
 - `configuration.slugs.stripDiacritics`. See [[configuration#General Configuration]].
 - The layout conditions `is-index`, `is-folder-index` and `not-<condition>`. See [[layout#Conditional Rendering]].
-- [[quartz/plugins/Explorer|Explorer]]: `sort`, `rootFolder`, and `order` in YAML. [[GitHubFlavoredMarkdown]]: `singleTilde`, `replacements`. [[ObsidianFlavoredMarkdown]]: `math`, `markdownEmbeds`, `blockWrappers`, `foldHeadings`, `foldLists`. [[CanvasPage]]: `wheelBehavior`, `textNodeMarkdown`.
+- [[docs/quartz/plugins/Explorer|Explorer]]: `sort`, `rootFolder`, and `order` in YAML. [[GitHubFlavoredMarkdown]]: `singleTilde`, `replacements`. [[ObsidianFlavoredMarkdown]]: `math`, `markdownEmbeds`, `blockWrappers`, `foldHeadings`, `foldLists`. [[CanvasPage]]: `wheelBehavior`, `textNodeMarkdown`.
 
 See [[whats-new#New in 5.3|What's new in 5.3]] for everything else.
 

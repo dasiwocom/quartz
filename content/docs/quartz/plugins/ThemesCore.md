@@ -13,7 +13,7 @@ enabled: false
 required: false
 ---
 
-This plugin styles your site with any Obsidian community theme. You name the theme; at build time the plugin downloads it (the same file Obsidian installs) and converts its CSS for Quartz. The [[quartz/features/darkmode|dark mode]] toggle switches between the theme's light and dark variants, and [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) exports apply as they do in Obsidian.
+This plugin styles your site with any Obsidian community theme. You name the theme; at build time the plugin downloads it (the same file Obsidian installs) and converts its CSS for Quartz. The [[docs/quartz/features/darkmode|dark mode]] toggle switches between the theme's light and dark variants, and [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) exports apply as they do in Obsidian.
 
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.

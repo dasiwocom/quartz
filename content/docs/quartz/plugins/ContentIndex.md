@@ -31,7 +31,7 @@ Options:
 - `rssFullHtml`: If `true`, the RSS feed includes the full rendered HTML content of each page. Defaults to `false`.
 - `rssSlug`: Slug to the generated RSS feed XML file. Defaults to `"index"`.
 - `includeEmptyFiles`: If `true` (default), content files with no body text are included in the generated index and resources.
-- `enabled`: set to `false` to emit none of these files ([[full-text search|search]], [[quartz/features/explorer|explorer]] and the [[graph view]] then have no data).
+- `enabled`: set to `false` to emit none of these files ([[full-text search|search]], [[docs/quartz/features/explorer|explorer]] and the [[graph view]] then have no data).
 
 > [!note]
 > An existing `@quartz-community/content-index` entry is applied to `configuration.contentIndex` automatically. Run `npx quartz plugin doctor --fix` to move it.
