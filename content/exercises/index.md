@@ -1,5 +1,5 @@
 ---
-title: 习题
+title: Exercises
 aliases:
 description:
 tags:

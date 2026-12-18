@@ -1,5 +1,5 @@
 ---
-title: 小说
+title: Novels
 aliases:
 description:
 tags:

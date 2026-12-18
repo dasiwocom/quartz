@@ -1,5 +1,5 @@
 ---
-title: 备忘
+title: Memos
 aliases:
 description:
 tags:
