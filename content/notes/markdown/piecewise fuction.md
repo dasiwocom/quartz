@@ -3,8 +3,8 @@ title:
 aliases:
 description:
 tags:
-  - math
   - markdown
+  - math
 cssclasses:
 permalink:
 ---

@@ -1,3 +1,11 @@
+---
+title:
+aliases:
+description:
+tags:
+cssclasses:
+permalink:
+---
 原问题（题目给的，叫**原线性规划**） 目标：$\boldsymbol{\max z = 6x_1 + 12x_2 + 3x_3 + 3x_4}$
 
 > $\max$ = maximize，意思：我们想让 $z$ 这个值，尽可能变得最大 $x_1,x_2,x_3,x_4$：**原变量**，就是我们要找的未知数（可以理解成4种产品的产量）

@@ -3,6 +3,7 @@ title:
 aliases:
 description:
 tags:
+  - fourier-series
 cssclasses:
 permalink:
 ---

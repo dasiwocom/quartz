@@ -1,3 +1,12 @@
+---
+title:
+aliases:
+description:
+tags:
+  - fourier-transform
+cssclasses:
+permalink:
+---
 
 $$
 x(t)=\begin{cases}

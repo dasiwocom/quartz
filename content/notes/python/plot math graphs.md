@@ -4,7 +4,7 @@ aliases:
 description:
 tags:
   - python
-  - math
+  - mtah
 cssclasses:
 permalink:
 ---

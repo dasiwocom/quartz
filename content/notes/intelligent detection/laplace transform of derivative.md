@@ -4,14 +4,13 @@ aliases:
 description:
 tags:
   - laplace-transform
+  - integration-by-parts
 cssclasses:
 permalink:
 ---
-咱们分开两层说： 第一：**公式 $\boldsymbol{\mathcal L[y']=sY(s)-y(0^-)}$ 是怎么来的（书上那个积分硬推出来的）** 第二：**我们做题的时候，为什么直接拿来用？**
+公式 $\boldsymbol{\mathcal L[y']=sY(s)-y(0^-)}$ 是怎么来的
 
----
-
-## 1、来源：用拉普拉斯的定义 + 分部积分（就是书上那个积分）
+来源：用拉普拉斯的定义 + 分部积分
 
 拉普拉斯定义： $$\mathcal L[f(t)]=\int_{0}^{\infty} f(t)e^{-st}dt$$ 现在我们要算 $\mathcal L[y'(t)]=\displaystyle\int_{0}^{\infty} y'(t),e^{-st}dt$
 
