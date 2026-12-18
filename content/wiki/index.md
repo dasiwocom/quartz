@@ -1,5 +1,5 @@
 ---
-title: 百科
+title: Wiki
 aliases:
 description:
 tags:

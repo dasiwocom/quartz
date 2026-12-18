@@ -1,3 +1,14 @@
+---
+title:
+aliases:
+description:
+tags:
+  - ventoy
+  - rufus
+  - boot
+cssclasses:
+permalink:
+---
 先来看Ventoy多系统启动盘和单系统盘的区别
 
 Etcher/Rufus单系统盘：直接把完整系统文件写入U盘，分区、引导、系统内核一次性全部成型。插上电脑就能直接加载整套系统，无中间步骤。整个U盘只装一个系统，剩下空间不能随便存文件。

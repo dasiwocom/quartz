@@ -1,5 +1,5 @@
 ---
-title: 公式
+title: Formulas
 aliases:
 description:
 tags:

@@ -1,3 +1,12 @@
+---
+title:
+aliases:
+description:
+tags:
+  - wordpress
+cssclasses:
+permalink:
+---
 刚搭建WordPress时，后台会没有链接管理，这就需要我们手动开启，在主题的functions.php文件里添加如下代码
 
 ```

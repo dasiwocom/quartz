@@ -1,3 +1,13 @@
+---
+title:
+aliases:
+description:
+tags:
+  - wordpress
+  - thumbnails
+cssclasses:
+permalink:
+---
 ```
 ;?php
 // 禁用WordPress原生所有自动裁剪图片尺寸

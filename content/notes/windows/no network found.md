@@ -1,3 +1,13 @@
+---
+title:
+aliases:
+description:
+tags:
+  - windows
+  - network
+cssclasses:
+permalink:
+---
 在安装Windows系统或者新电脑初次启动的时候，可能出现一个困境：电脑需要联网才能进行下一步，但新系统还没有网络驱动没有办法联网
 
 在联网页面，键盘按下Shift+F10，如果没弹出黑框，笔记本就按Fn + Shift + F10弹出黑色命令窗口，输入这一行，直接敲回车：

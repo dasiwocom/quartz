@@ -1,3 +1,13 @@
+---
+title:
+aliases:
+description:
+tags:
+  - html
+  - css
+cssclasses:
+permalink:
+---
 在使用AI开发网页时，他会经常漏掉一些很影响美观的设置
 
 在手机点击网页的按钮，链接时，会经常有透明灰色阴影随着点击出现，这让有强迫症的看起来很难受

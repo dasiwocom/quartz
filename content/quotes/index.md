@@ -1,5 +1,5 @@
 ---
-title: 语录
+title: Quotes
 aliases:
 description:
 tags:

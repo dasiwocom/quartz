@@ -1,5 +1,5 @@
 ---
-title: 书签
+title: Bookmarks
 aliases:
 description:
 tags:
@@ -338,3 +338,4 @@ permalink:
 - [稿定设计](https://www.gaoding.com/)
 - [Doyoudo](https://www.doyoudo.com/)
 - [爱给网](https://www.aigei.com/)
+- https://www.geogebra.org/

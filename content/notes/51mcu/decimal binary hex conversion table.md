@@ -1,3 +1,14 @@
+---
+title:
+aliases:
+description:
+tags:
+  - decimal
+  - binary
+  - hex
+cssclasses:
+permalink:
+---
 | 十进制 | 二进制  | 十六进制 |
 | --- | ---- | ---- |
 | 0   | 0000 | 0    |

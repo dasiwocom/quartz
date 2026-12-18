@@ -1,3 +1,13 @@
+---
+title:
+aliases:
+description:
+tags:
+  - windows
+  - wifi
+cssclasses:
+permalink:
+---
 临时测试可以先把无线网卡拔下来然后重新插上去
 
 先打开设置>系统>电源，查看节能模式是否开启

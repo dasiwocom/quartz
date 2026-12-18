@@ -1,5 +1,5 @@
 ---
-title: 词典
+title: Dictionary
 aliases:
 description:
 tags:

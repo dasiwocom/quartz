@@ -1,5 +1,5 @@
 ---
-title: 笔记
+title: Notes
 aliases:
 description:
 tags:
