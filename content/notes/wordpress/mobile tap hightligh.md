@@ -8,11 +8,9 @@ tags:
 cssclasses:
 permalink:
 ---
-在使用AI开发网页时，他会经常漏掉一些很影响美观的设置
-
-在手机点击网页的按钮，链接时，会经常有透明灰色阴影随着点击出现，这让有强迫症的看起来很难受
-
-这是手机浏览器自带的触摸高亮，是浏览器自带的点击反馈，消除方法是将如下CSS加到样式表里面
+When using AI to develop Web pages, it often omits[^omit] certain styling settings that greatly affect the visual appearance.
+On mobile devices, tapping buttons or links on a webpage frequently brings up a translucent[^translucent] gray highlight. This can be quite annoying for those who are about neat visuals.
+This is the default mobile browser touch highlight effect, a built-in[^built-in] tap feedback. To remove it, add the following CSS to your stylesheet.
 
 ```
 /* 清除移动端点击灰色高亮 */
@@ -24,3 +22,7 @@ button, a {
     outline: none;
 }
 ```
+
+[^omit]: to leave somthing out, not include it
+[^translucent]: not solid clear;you can partly see throught it 
+[^built-in]: already inside a program or device, not added after

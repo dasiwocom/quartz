@@ -8,7 +8,10 @@ tags:
 cssclasses:
 permalink:
 ---
-在学习江协科技51单片机的LCD1602液晶屏时，很多初学者都遇到过这么个状况：程序明明写对了，编译也没报错，烧进去屏幕却只显示一横排方块，或者干脆只亮屏没有字。![[1797600336766.webp]]
-LCD1602 屏幕上有十六个字符位，每个位置要显示出字符，靠的是一定的驱动电压，而这个电压决定了字符的深浅，也就是对比度。这个对比度不是固定死的，它由屏幕第三脚，也就是 VO 引脚上的电压决定。普中实验板上，这个电压是通过一个白色的小电位器来调节的，你可以把它理解成一个能手动旋转的电阻。![[1797600356397.webp]]
-用工具把这个电位器顺时针或者逆时针多调整几次，就可以看到白色字母慢慢清楚显示出来
+When learning to use the LCD1602 display with the 51mcu from jiangxie，many beginners run into this problem: the code looks correct, complies without errors, but after being flashed to the chip, the screen onlys shows a single row of solid blocks, or just lights up with no text at all.![[1797600336766.webp]]
+The LCD1602 screen has sixteen character positions. For a character to appear at each position, a specific driving voltage is required. This voltage controls how dark or light the characters look, which is known as contrast. Contrast is not fixed; it is determined by the voltage on pin 3 of the screen, the VO pin. On the Puzhong development board, this voltage is adjusted using a small white potentiometer[^potentiometer], which you can think of as a manually adjustable resistor[^resistor].![[1797600356397.webp]]
+Using a tool to turn the potentiometer clockwise or counterclockwise several times, and you will see the white characters gradually become clear.
 ![[1797600376945.webp]]
+
+[^potentiometer]:电位器
+[^resistor]:电阻器

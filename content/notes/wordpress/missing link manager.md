@@ -7,9 +7,9 @@ tags:
 cssclasses:
 permalink:
 ---
-刚搭建WordPress时，后台会没有链接管理，这就需要我们手动开启，在主题的functions.php文件里添加如下代码
+When first setup wordpress, the link manager option may not appear in the admin dashboard. We need to enable it manually by addig the following code to the theme's functions.php file.
 
 ```
-//开启后台链接管理
+//enable link manager
 add_filter( 'pre_option_link_manager_enabled', '__return_true' );
 ```

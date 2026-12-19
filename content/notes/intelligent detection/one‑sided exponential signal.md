@@ -7,7 +7,6 @@ tags:
 cssclasses:
 permalink:
 ---
-
 $$
 x(t)=\begin{cases}
 0, & t<0\\[4pt]
