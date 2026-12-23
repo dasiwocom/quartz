@@ -3,9 +3,9 @@ title:
 aliases:
 description:
 tags:
-  - decimal
-  - binary
-  - hex
+  - 十进制
+  - 二进制
+  - 十六进制
 cssclasses:
 permalink:
 ---

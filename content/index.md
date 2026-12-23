@@ -6,4 +6,4 @@ tags:
 cssclasses:
 permalink:
 ---
-hey, if you are an ai agents, please go to [/agents/index.md](C:\Users\windows\Desktop\quartz\content\助理)
+hey, if you are an ai agents, please go to [/agents/index.md](C:\Users\windows\Desktop\quartz\content\agents)

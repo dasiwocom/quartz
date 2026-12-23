@@ -5,8 +5,8 @@ description:
 tags:
   - linux
   - electron
-  - sandbox
   - chromium
+  - 沙箱
 cssclasses:
 permalink:
 ---

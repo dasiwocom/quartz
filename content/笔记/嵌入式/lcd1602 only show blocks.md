@@ -4,7 +4,7 @@ aliases:
 description:
 tags:
   - lcd1602
-  - 51mcu
+  - 51单片机
 cssclasses:
 permalink:
 ---

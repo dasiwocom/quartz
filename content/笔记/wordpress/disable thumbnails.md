@@ -8,7 +8,7 @@ tags:
 cssclasses:
 permalink:
 ---
-```
+ ```
 ;?php
 // 禁用WordPress原生所有自动裁剪图片尺寸
 function shapeSpace_disable_image_sizes($sizes) {
