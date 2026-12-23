@@ -4,7 +4,6 @@ aliases:
 description:
 tags:
   - markdown
-  - greek
 cssclasses:
 permalink:
 ---

@@ -4,7 +4,6 @@ aliases:
 description:
 tags:
   - wordpress
-  - thumbnail
 cssclasses:
 permalink:
 ---
