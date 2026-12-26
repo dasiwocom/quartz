@@ -1,5 +1,5 @@
 ---
-title: 不在五行之中
+title:
 aliases:
 description:
 tags:
