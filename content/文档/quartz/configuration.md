@@ -292,10 +292,10 @@ The object form supports the following fields:
 
 | Field    | Required | Description                                                                                               |
 | -------- | :------: | --------------------------------------------------------------------------------------------------------- |
-| `repo`   |    ✅    | Git repository URL (e.g. `https://github.com/user/repo.git`).                                             |
-| `subdir` |    ❌    | Subdirectory within the repository that contains the plugin. Used for monorepo-style plugin repositories. |
-| `ref`    |    ❌    | Git ref (branch or tag) to pin to. Equivalent to the `#ref` suffix on string sources.                     |
-| `name`   |    ❌    | Override the directory name used in `.quartz/plugins/`. Defaults to the repository name.                  |
+| `repo`   |    ✅     | Git repository URL (e.g. `https://github.com/user/repo.git`).                                             |
+| `subdir` |    ❌     | Subdirectory within the repository that contains the plugin. Used for monorepo-style plugin repositories. |
+| `ref`    |    ❌     | Git ref (branch or tag) to pin to. Equivalent to the `#ref` suffix on string sources.                     |
+| `name`   |    ❌     | Override the directory name used in `.quartz/plugins/`. Defaults to the repository name.                  |
 
 > [!example] Example
 > A plugin in the `plugin/` subdirectory of a repository, pinned to a tag:
